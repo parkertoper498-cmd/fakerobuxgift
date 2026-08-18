@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FakeRobuxGift — DEMO</title>
+<style>
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+        color: #222;
+    }
+
+    header {
+        background: #111;
+        color: white;
+        padding: 18px 30px;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .demo {
+        background: #ffcc00;
+        color: #111;
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+    }
+
+    .container {
+        max-width: 500px;
+        margin: 60px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 5px 25px rgba(0,0,0,.12);
+        text-align: center;
+    }
+
+    .robux {
+        font-size: 42px;
+        font-weight: bold;
+        margin: 20px;
+    }
+
+    input {
+        width: 100%;
+        padding: 14px;
+        margin: 8px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+        margin-top: 15px;
+        border: 0;
+        border-radius: 8px;
+        background: #00a2ff;
+        color: white;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #008bd8;
+    }
+
+    #message {
+        margin-top: 20px;
+        font-weight: bold;
+    }
+
+    .warning {
+        margin-top: 25px;
+        font-size: 13px;
+        color: #777;
+    }
+</style>
+</head>
+
+<body>
+
+<header>FakeRobuxGift</header>
+
+<div class="demo">
+    ⚠️ DEMO WEBSITE — GEEN ECHTE ROBUX
+</div>
+
+<div class="container">
+    <h1>🎁 Robux Gift Demo</h1>
+
+    <div class="robux">💰 10,000 R$</div>
+
+    <p>Voer een <b>fictieve gebruikersnaam</b> in om de demo te testen.</p>
+
+    <input id="username" placeholder="Demo gebruikersnaam">
+
+    <button onclick="sendGift()">Send Fake Gift</button>
+
+    <div id="message"></div>
+
+    <div class="warning">
+        Dit is een onafhankelijke demo. Er worden geen Roblox-accounts,
+        wachtwoorden of echte Robux verwerkt.
+    </div>
+</div>
+
+<script>
+function sendGift() {
+    const username = document.getElementById("username").value.trim();
+    const message = document.getElementById("message");
+
+    if (!username) {
+        message.textContent = "Vul eerst een fictieve gebruikersnaam in.";
+        message.style.color = "red";
+        return;
+    }
+
+    message.textContent =
+        "🎁 DEMO: 10.000 fake Robux zouden naar " +
+        username +
+        " worden gestuurd!";
+    message.style.color = "green";
+}
+</script>
+
+</body>
+</html>
